@@ -1,6 +1,6 @@
 # Freedom countdown
 
-A static, mobile-friendly countdown page for **19 February 2027**. Visitors see
+A static, mobile-friendly countdown page for **31 March 2027**. Visitors see
 an “Enter codeword” prompt first. The countdown appears only after the correct
 codeword is entered.
 
