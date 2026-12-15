@@ -1,10 +1,10 @@
-const TARGET_DATE = new Date("2027-02-19T00:00:00+01:00");
+const TARGET_DATE = new Date("2027-03-31T00:00:00+02:00");
 const SECOND_IN_MILLISECONDS = 1000;
 const MINUTE_IN_MILLISECONDS = 60 * SECOND_IN_MILLISECONDS;
 const HOUR_IN_MILLISECONDS = 60 * MINUTE_IN_MILLISECONDS;
 const DAY_IN_MILLISECONDS = 24 * HOUR_IN_MILLISECONDS;
 const TWELVE_WEEKS_IN_MILLISECONDS = 12 * 7 * DAY_IN_MILLISECONDS;
-const TARGET_CALENDAR_DATE = new Date(Date.UTC(2027, 1, 19));
+const TARGET_CALENDAR_DATE = new Date(Date.UTC(2027, 2, 31));
 
 // SHA-256 of the codeword. The codeword itself is not stored in the page source.
 const CODEWORD_HASH =
@@ -61,7 +61,7 @@ function renderCountdown(units, mode) {
 
   countdown.setAttribute(
     "aria-label",
-    `${spokenTime} left until freedom, on 19 February 2027.`,
+    `${spokenTime} left until freedom, on 31 March 2027.`,
   );
 }
 
